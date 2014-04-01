@@ -1,4 +1,6 @@
 This page contains basic installation instructions to run the game. This will get you a copy of the source code which, if you like, you can change locally. This will not allow you to upload changes back and share them. If you want to do that you will need to fork this repository. Instructions can be found [here](https://help.github.com/articles/fork-a-repo).
+<p>
+This should work on Linux, Mac & Windows, although I have only tested the game on Linux and Mac.
 
 ## Install pre-reqs
 * install pygame<br> Installation instructions can be found here: http://www.pygame.org
