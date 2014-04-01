@@ -11,6 +11,8 @@ This page contains basic installation instructions to run the game. This will ge
 
 <i>Note: Depending on your platform you will need to install git. A recent Mac should prompt you for the installation of git upon using the command above. On a linux distribution you will need to install the git-core package.</i>
 
+<i>Note: On Mac you will need to install X11 from http://xquartz.macosforge.org/landing/ as well.</i>
+
 ## Run
 * Open command line and navigate to the Warrens directory you created above.
 * Run the following command:<br>
