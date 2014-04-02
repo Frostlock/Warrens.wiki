@@ -3,19 +3,19 @@ This page contains basic installation instructions to run the game. This will ge
 This should work on Linux, Mac & Windows, although I have only tested the game on Linux and Mac.
 
 ## Install pre-reqs
-* **install python**<br>
+* **install Python**<br>
    Linux and Mac usually come with python pre-installed.<br>
-   For Windows you will need to download and install python, you can find the relevant downloads [here](https://www.python.org/download/releases/2.7.6). Please grab the 32 bit version (even on a 64 bit system) as pygame releases are only compatible with the 32 bit versions at the moment.<br>
-   By running `python -V` you can check which python version is installed. Note that Warrens is developed on Python 2.7.6, specifically on Python 3 and above it will probably not work.
+   For Windows you will need to download and install Python, you can find the relevant downloads [here](https://www.python.org/download/releases/2.7.6). Please grab the 32 bit version (even on a 64 bit system) as pygame releases are only compatible with the 32 bit versions at the moment.<br>
+   By running `python -V` you can check which Python version is installed. Note that Warrens is developed on Python 2.7.6, specifically on Python 3 and above it will probably not work.
 * **install pygame**<br>
   Installation instructions can be found here: http://www.pygame.org <br>
   For Linux the easiest is to grab the pygame package from your distribution repository. <br>
   For Mac and Windows there are pre-packaged pygame installers on the pygame website. Note that you want to grab the installer that matches your Python version (preferably 2.7)
-* **install git**<br>
-  Depending on your platform you will need to install git. <br>
-  A recent Mac should prompt you for the installation of git upon using the git command for the first time.<br>
+* **install Git**<br>
+  Depending on your platform you will need to install Git. <br>
+  A recent Mac should prompt you for the installation of Git upon using the git command for the first time.<br>
   On a linux distribution you will need to install the git-core package which should be available in your distribution. <br>
-  For Windows you can download the latest version of git [here](http://git-scm.com/download/win).
+  For Windows you can download the latest version of Git [here](http://git-scm.com/download/win). During installation select "Run Git from the Windows command prompt
 
 <i>Note: On Mac you will need to install X11 from http://xquartz.macosforge.org/landing/ as well.</i>
 
