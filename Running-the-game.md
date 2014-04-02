@@ -21,10 +21,10 @@ This should work on Linux, Mac & Windows, although I have only tested the game o
 
 ## Grab a copy of the Warrens code
 * open command line and navigate to where you want to install Warrens.
-* create a subdirectory called "Warrens", don't go into the subdirectory
+* create a subdirectory called "Warrens", don't go into the subdirectory.
 * clone the git repository using the following command:<br>
 `git clone https://github.com/Frostlock/Warrens.git`<br>
-This will grab a copy of the Warrens source code and place it in the Warrens directory you just created.
+This will grab a copy of the Warrens source code and place it in the Warrens subdirectory you just created.
 
 ## Running Warrens
 * Open command line and navigate to the Warrens directory you created above.
@@ -32,5 +32,9 @@ This will grab a copy of the Warrens source code and place it in the Warrens dir
 `python Launcher.py`<br>
   On windows the python installer might not have updated your PATH variable. In this case you can explicitly point to the Python executable. For example on my Windows 8 machine:<br>
 `c:\Python27\python.exe Launcher.py`
+
+
 ## Upgrading to the latest Warrens version
-Git makes this very easy, go to the directory in which you 
+Git makes this very easy:
+* Open command line and navigate to the Warrens directory in which you cloned a copy of source code.
+* Run `git pull` (this will pull in the latest release of Warrens code from GitHub)
