@@ -15,17 +15,22 @@ This should work on Linux, Mac & Windows, although I have only tested the game o
   Depending on your platform you will need to install Git. <br>
   A recent Mac should prompt you for the installation of Git upon using the git command for the first time.<br>
   On a linux distribution you will need to install the git-core package which should be available in your distribution. <br>
-  For Windows you can download the latest version of Git [here](http://git-scm.com/download/win). During installation select "Run Git from the Windows command prompt
+  For Windows you can download the latest version of Git [here](http://git-scm.com/download/win). During installation select option "Run Git from the Windows command prompt", you can leave the other options as they are.
 
 <i>Note: On Mac you will need to install X11 from http://xquartz.macosforge.org/landing/ as well.</i>
 
 ## Grab a copy of the Warrens code
-* create a directory some place on your computer
-* open command line and navigate to the new directory
+* open command line and navigate to where you want to install Warrens.
+* create a subdirectory called "Warrens", don't go into the subdirectory
 * clone the git repository using the following command:<br>
-`git clone https://github.com/Frostlock/Warrens.git`
+`git clone https://github.com/Frostlock/Warrens.git`<br>
+This will grab a copy of the Warrens source code and place it in the Warrens directory you just created.
 
-## Run
+## Running Warrens
 * Open command line and navigate to the Warrens directory you created above.
 * Run the following command:<br>
-`python Launcher.py`
+`python Launcher.py`<br>
+  On windows the python installer might not have updated your PATH variable. In this case you can explicitly point to the Python executable. For example on my Windows 8 machine:<br>
+`c:\Python27\python.exe Launcher.py`
+## Upgrading to the latest Warrens version
+Git makes this very easy, go to the directory in which you 
