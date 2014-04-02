@@ -5,9 +5,12 @@ This should work on Linux, Mac & Windows, although I have only tested the game o
 ## Install pre-reqs
 * install python<br>
    Linux and Mac usually come with python pre-installed.<br>
-   For Windows you will need to download and install python, you can find the relevant downloads [here](https://www.python.org/download/releases/2.7.6)<br>
+   For Windows you will need to download and install python, you can find the relevant downloads [here](https://www.python.org/download/releases/2.7.6). Please grab the 32 bit version (even on a 64 bit system) as pygame releases are only compatible with the 32 bit versions at the moment.<br>
    By running `python -V` you can check which python version is installed. Note that Warrens is developed on Python 2.7.6, specifically on Python 3 and above it will probably not work.
-* install pygame<br> Installation instructions can be found here: http://www.pygame.org
+* install pygame<br>
+  Installation instructions can be found here: http://www.pygame.org <br>
+  For Linux the easiest is to grab the pygame package from your distribution repository. <br>
+  For Mac and Windows there are pre-packaged pygame installers on the pygame website. Note that you want to grab the installer that matches your Python version (preferably 2.7)
 
 ## Grab a copy of the Warrens code
 * create a directory some place on your computer
