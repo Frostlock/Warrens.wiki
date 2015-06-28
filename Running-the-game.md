@@ -15,6 +15,8 @@ This was tested on Linux. In theory it should work on Mac and Windows as well. H
   These are the Python bindings for OpenGL. You can find them on http://pyopengl.sourceforge.net
   Since you already have Python, installing PyOpenGL is easy, just run the following command:<br>
 `pip install PyOpenGL PyOpenGL_accelerate`
+  If the pip way does not work, on linux you can try using
+`sudo apt-get install python-opengl`
 
 * **install Git**<br>
   Depending on your platform you will need to install Git. <br>
