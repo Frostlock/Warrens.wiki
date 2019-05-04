@@ -17,6 +17,8 @@ This was tested on Linux. In theory it should work on Mac and Windows as well. H
 `pip install PyOpenGL PyOpenGL_accelerate`<br>
   If the pip way does not work, on linux you can try using:<br>
 `sudo apt-get install python-opengl`
+  Glut files are no longer part of the opengl packages, grab them using:<br>
+`sudo apt-get install freeglut3-dev`
 
 * **install Git**<br>
   Depending on your platform you will need to install Git. <br>
